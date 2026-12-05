@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.chiroflow/clinic-growth",
+  "title": "ChiroFlow Clinic Growth",
+  "description": "Free read-only chiropractic SEO benchmarks, review math, ROI modeling, and AI visibility checks.",
+  "repository": {
+    "url": "https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://www.chiroflow.ai/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.chiroflow.ai/api/mcp"
+    }
+  ]
+}
