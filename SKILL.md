@@ -1,11 +1,11 @@
 ---
 name: chiroflow-clinic-growth
-description: Read-only chiropractic marketing benchmarks, Google review rating math, offer ROI scenarios, and live multi-engine AI visibility checks via https://www.chiroflow.ai/api/mcp.
+description: Read-only chiropractic marketing benchmarks, Google review rating math, offer ROI scenarios, and live multi-engine AI visibility checks via https://chiroflow.ai/api/mcp.
 ---
 
 # ChiroFlow Clinic Growth MCP
 
-Connect to the free, no-auth Streamable HTTP MCP endpoint at `https://www.chiroflow.ai/api/mcp`.
+Connect to the free, no-auth Streamable HTTP MCP endpoint at `https://chiroflow.ai/api/mcp`.
 
 ## Available Read-Only Tools
 1. `check_clinic_ai_visibility`: Check whether a US chiropractic clinic is cited across ChatGPT, Gemini, Google AI, and Perplexity for its city.

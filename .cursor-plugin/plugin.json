@@ -3,13 +3,13 @@
   "displayName": "ChiroFlow Clinic Growth",
   "version": "1.0.0",
   "description": "Free read-only chiropractic SEO benchmarks, review math, offer ROI modeling, and clinic AI visibility connector.",
-  "author": { "name": "ChiroFlow", "url": "https://www.chiroflow.ai" },
-  "homepage": "https://www.chiroflow.ai/mcp",
+  "author": { "name": "ChiroFlow", "url": "https://chiroflow.ai" },
+  "homepage": "https://chiroflow.ai/mcp",
   "repository": "https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp",
   "license": "MIT",
   "mcpServers": {
     "chiroflow-clinic-growth": {
-      "url": "https://www.chiroflow.ai/api/mcp"
+      "url": "https://chiroflow.ai/api/mcp"
     }
   }
 }

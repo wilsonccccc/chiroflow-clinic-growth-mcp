@@ -1,15 +1,17 @@
 # ChiroFlow Clinic Growth - Remote MCP Connector
 
+[![ChiroFlow Clinic Growth MCP connector](https://glama.ai/mcp/connectors/ai.chiroflow/clinic-growth/badges/score.svg)](https://glama.ai/mcp/connectors/ai.chiroflow/clinic-growth)
+
 Free, no-authentication Streamable HTTP Model Context Protocol (MCP) connector for chiropractic clinic marketing benchmarks, Google review math, offer ROI modeling, and live clinic AI search visibility checks.
 
-- **Remote Endpoint:** `https://www.chiroflow.ai/api/mcp`
+- **Remote Endpoint:** `https://chiroflow.ai/api/mcp`
 - **Transport:** Streamable HTTP (JSON-RPC 2.0, MCP `2025-06-18` / `2025-03-26`)
 - **Authentication:** None (public read-only tools)
 - **Rate Limit:** 60 requests / minute / IP
-- **Documentation:** https://www.chiroflow.ai/mcp
-- **Privacy Policy:** https://www.chiroflow.ai/privacy-policy
-- **Terms of Service:** https://www.chiroflow.ai/terms-of-service
-- **Support:** https://www.chiroflow.ai/support (`support@chiroflow.ai`)
+- **Documentation:** https://chiroflow.ai/mcp
+- **Privacy Policy:** https://chiroflow.ai/privacy-policy
+- **Terms of Service:** https://chiroflow.ai/terms-of-service
+- **Support:** https://chiroflow.ai/support (`support@chiroflow.ai`)
 
 ## Tools (All Read-Only)
 
@@ -23,14 +25,14 @@ Free, no-authentication Streamable HTTP Model Context Protocol (MCP) connector f
 ## Quick Install
 
 ### Claude.ai / Claude Connectors
-Add custom connector with URL `https://www.chiroflow.ai/api/mcp` and **No sign in**.
+Add custom connector with URL `https://chiroflow.ai/api/mcp` and **No sign in**.
 
 ### ChatGPT Custom MCP
-Add custom MCP server with URL `https://www.chiroflow.ai/api/mcp` and **No authentication**.
+Add custom MCP server with URL `https://chiroflow.ai/api/mcp` and **No authentication**.
 
 ### Claude Code
 ```bash
-claude mcp add --transport http chiroflow-clinic-growth https://www.chiroflow.ai/api/mcp
+claude mcp add --transport http chiroflow-clinic-growth https://chiroflow.ai/api/mcp
 ```
 
 ### Cursor (`~/.cursor/mcp.json`)
@@ -38,7 +40,7 @@ claude mcp add --transport http chiroflow-clinic-growth https://www.chiroflow.ai
 {
   "mcpServers": {
     "chiroflow-clinic-growth": {
-      "url": "https://www.chiroflow.ai/api/mcp"
+      "url": "https://chiroflow.ai/api/mcp"
     }
   }
 }

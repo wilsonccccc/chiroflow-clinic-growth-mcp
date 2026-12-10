@@ -2,7 +2,7 @@
   "mcpServers": {
     "chiroflow-clinic-growth": {
       "type": "http",
-      "url": "https://www.chiroflow.ai/api/mcp"
+      "url": "https://chiroflow.ai/api/mcp"
     }
   }
 }

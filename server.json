@@ -8,11 +8,11 @@
     "source": "github"
   },
   "version": "1.0.0",
-  "websiteUrl": "https://www.chiroflow.ai/mcp",
+  "websiteUrl": "https://chiroflow.ai/mcp",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://www.chiroflow.ai/api/mcp"
+      "url": "https://chiroflow.ai/api/mcp"
     }
   ]
 }
