@@ -2,6 +2,8 @@
 
 [![ChiroFlow Clinic Growth MCP connector](https://glama.ai/mcp/connectors/ai.chiroflow/clinic-growth/badges/score.svg)](https://glama.ai/mcp/connectors/ai.chiroflow/clinic-growth)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-iamdannyveiga-chiroflow-clinic-growth-mcp-f0f5f21e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-iamdannyveiga-chiroflow-clinic-growth-mcp-f0f5f21e)
+
 Free, no-authentication Streamable HTTP Model Context Protocol (MCP) connector for chiropractic clinic marketing benchmarks, Google review math, offer ROI modeling, and live clinic AI search visibility checks.
 
 - **Remote Endpoint:** `https://chiroflow.ai/api/mcp`
